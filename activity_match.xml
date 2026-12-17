@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/dagdy_background">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/dagdy_white"
+        android:elevation="2dp"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/dagdy_primary"
+        app:title="Smart Match"
+        app:titleTextColor="@color/dagdy_navy"
+        app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="D A G D Y"
+                android:textColor="@color/dagdy_primary"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.16"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Өзіңе лайық серіктес тап"
+                android:textColor="@color/dagdy_navy"
+                android:textSize="26sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Дағдыларыңды бөлісіп, жаңа нәрсе үйренуге дайын адамдарды ізде."
+                android:textColor="@color/dagdy_secondary"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"/>
+
+            <!-- SMART MATCH CARD -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/dagdy_logo_bg"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✦  SMART MATCH"
+                    android:textColor="#E8E1FF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Саған сәйкес адамды табайық!"
+                    android:textColor="@color/dagdy_white"
+                    android:textSize="20sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:text="Жүйе сен үйрете алатын және үйренгің келетін дағдыларды салыстырады."
+                    android:textColor="#E8E1FF"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="3dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFindMatches"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:layout_marginTop="20dp"
+                    android:text="Сәйкестікті іздеу"
+                    android:textAllCaps="false"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/dagdy_primary"
+                    app:cornerRadius="14dp"
+                    app:backgroundTint="@color/dagdy_white"/>
+
+            </LinearLayout>
+
+            <!-- MATCH RESULTS -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:text="Саған ұсынылатын адамдар"
+                android:textColor="@color/dagdy_navy"
+                android:textSize="19sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Саған сәйкес келетін пайдаланушылар"
+                android:textColor="@color/dagdy_secondary"
+                android:textSize="13sp"/>
+
+            <LinearLayout
+                android:id="@+id/matchContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="24dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

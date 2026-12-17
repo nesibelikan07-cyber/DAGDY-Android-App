@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:id="@+id/drawer_main_group"
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/drawerHome"
+            android:orderInCategory="0"
+            android:icon="@drawable/ic_home"
+            android:title="Басты бет" />
+
+        <item
+            android:id="@+id/drawerSkills"
+            android:orderInCategory="1"
+            android:icon="@drawable/ic_school"
+            android:title="Менің дағдыларым" />
+
+        <item
+            android:id="@+id/drawerMatches"
+            android:orderInCategory="2"
+            android:icon="@drawable/ic_search"
+            android:title="Сәйкестіктер" />
+
+        <item
+            android:id="@+id/drawerRequests"
+            android:orderInCategory="3"
+            android:icon="@drawable/ic_requests"
+            android:title="Өтінімдер" />
+
+        <item
+            android:id="@+id/drawerChats"
+            android:orderInCategory="4"
+            android:icon="@drawable/ic_chat"
+            android:title="Чаттар" />
+
+        <item
+            android:id="@+id/drawerProfile"
+            android:orderInCategory="7"
+            android:icon="@drawable/ic_person"
+            android:title="Профиль" />
+
+    </group>
+
+    <item
+        android:id="@+id/drawerLogout"
+        android:orderInCategory="9"
+        android:icon="@drawable/ic_logout"
+        android:title="Аккаунттан шығу" />
+
+</menu>

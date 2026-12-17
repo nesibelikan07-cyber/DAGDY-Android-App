@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Интернет -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Хабарландырулар -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Құрылғы қайта қосылғаннан кейін жоспарларды қалпына келтіру үшін -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="DAGDY"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DAGDY"
+        android:roundIcon="@mipmap/ic_launcher_round">
+
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ReportActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".FavoritesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MyLessonsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LessonCalendarActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AchievementsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChatsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SkillsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MatchActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RequestActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- Еске салғыш хабарламасын қабылдайтын компонент -->
+        <receiver
+            android:name=".LessonReminderReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Қосымшаны іске қосу -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

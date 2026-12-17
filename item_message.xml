@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="5dp"
+    android:paddingEnd="5dp"
+    android:paddingTop="5dp"
+    android:paddingBottom="7dp">
+
+    <!-- ФАЙЛ КАРТОЧКАСЫ -->
+    <LinearLayout
+        android:id="@+id/fileCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:padding="12dp"
+        android:background="@drawable/dagdy_card_bg"
+        android:elevation="1dp">
+
+        <!-- СУРЕТ -->
+        <ImageView
+            android:id="@+id/ivFilePreview"
+            android:layout_width="230dp"
+            android:layout_height="170dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:contentDescription="Жіберілген сурет"/>
+
+        <!-- ВИДЕО -->
+        <FrameLayout
+            android:id="@+id/videoPreview"
+            android:layout_width="230dp"
+            android:layout_height="145dp"
+            android:visibility="gone"
+            android:background="#111D3B">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="▶"
+                android:textColor="#FFFFFF"
+                android:textSize="46sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="10dp"
+                android:text="Видеоны ойнату"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:id="@+id/tvVideoPlay"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text=""
+                android:contentDescription="Видеоны ойнату"/>
+        </FrameLayout>
+
+        <!-- АУДИО -->
+        <LinearLayout
+            android:id="@+id/audioControls"
+            android:layout_width="230dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvAudioPlay"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:gravity="center"
+                android:text="▶"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:background="@drawable/dagdy_logo_bg"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="8dp">
+
+                <SeekBar
+                    android:id="@+id/audioSeek"
+                    android:layout_width="match_parent"
+                    android:layout_height="25dp"
+                    android:progressTint="@color/dagdy_primary"
+                    android:thumbTint="@color/dagdy_primary"/>
+
+                <TextView
+                    android:id="@+id/tvAudioTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Аудио"
+                    android:textColor="@color/dagdy_secondary"
+                    android:textSize="10sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ҚҰЖАТ -->
+        <TextView
+            android:id="@+id/tvFileIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📄"
+            android:textSize="32sp"/>
+
+        <TextView
+            android:id="@+id/tvFileName"
+            android:layout_width="230dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/dagdy_navy"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end"/>
+
+        <TextView
+            android:id="@+id/tvFileSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/dagdy_secondary"
+            android:textSize="11sp"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- ХАБАРЛАМА -->
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="280dp"
+        android:minWidth="45dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="11dp"
+        android:paddingBottom="11dp"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:lineSpacingExtra="2dp"
+        android:background="@drawable/dagdy_logo_bg"/>
+
+    <!-- УАҚЫТ -->
+    <TextView
+        android:id="@+id/tvMessageTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="5dp"
+        android:textColor="@color/dagdy_secondary"
+        android:textSize="10sp"/>
+
+</LinearLayout>

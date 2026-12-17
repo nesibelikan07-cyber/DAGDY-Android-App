@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/dagdy_background">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ЖЕКЕ КАБИНЕТ"
+                android:textColor="@color/dagdy_primary"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="9dp"
+                android:text="Менің профилім"
+                android:textColor="@color/dagdy_navy"
+                android:textSize="26sp"
+                android:textStyle="bold"/>
+
+            <!-- PROFILE CARD -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/dagdy_logo_bg"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="22dp"
+                android:elevation="2dp">
+
+                <ImageView
+                    android:id="@+id/ivProfileAvatar"
+                    android:layout_width="82dp"
+                    android:layout_height="82dp"
+                    android:background="@drawable/avatar_circle_bg"
+                    android:src="@drawable/ic_person"
+                    android:contentDescription="Профиль суреті"
+                    android:scaleType="centerCrop"
+                    android:clipToOutline="true"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Суретті өзгерту үшін басыңыз"
+                    android:textColor="#E8E1FF"
+                    android:textSize="12sp"/>
+
+                <TextView
+                    android:id="@+id/tvProfileName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Пайдаланушы"
+                    android:textColor="@color/dagdy_white"
+                    android:textSize="21sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="DAGDY мүшесі"
+                    android:textColor="#E8E1FF"
+                    android:textSize="13sp"/>
+
+            </LinearLayout>
+
+            <!-- ACCOUNT INFORMATION -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="27dp"
+                android:text="Аккаунт ақпараты"
+                android:textColor="@color/dagdy_navy"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:background="@drawable/dagdy_card_bg"
+                android:orientation="vertical"
+                android:padding="17dp"
+                android:elevation="1dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Электрондық пошта"
+                    android:textColor="@color/dagdy_secondary"
+                    android:textSize="12sp"/>
+
+                <TextView
+                    android:id="@+id/tvProfileEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="email@example.com"
+                    android:textColor="@color/dagdy_text"
+                    android:textSize="16sp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="15dp"
+                    android:background="@color/dagdy_border"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Аккаунт мәртебесі"
+                    android:textColor="@color/dagdy_secondary"
+                    android:textSize="12sp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:text="Белсенді"
+                    android:textColor="@color/dagdy_green"
+                    android:textSize="15sp"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+            <!-- TRUST RATING -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:text="Сенімділік рейтингі"
+                android:textColor="@color/dagdy_navy"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:background="@drawable/dagdy_card_bg"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:elevation="1dp">
+
+                <TextView
+                    android:id="@+id/tvAverageRating"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textColor="@color/dagdy_primary"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/tvRatingStars"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="☆☆☆☆☆"
+                    android:textColor="#F5A623"
+                    android:textSize="25sp"
+                    android:gravity="center"
+                    android:layout_marginTop="3dp"/>
+
+                <TextView
+                    android:id="@+id/tvRatingCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Әзірге пікір жоқ"
+                    android:textColor="@color/dagdy_secondary"
+                    android:textSize="13sp"
+                    android:gravity="center"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@color/dagdy_border"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Соңғы пікірлер"
+                    android:textColor="@color/dagdy_navy"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="15dp"/>
+
+                <LinearLayout
+                    android:id="@+id/reviewsContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="10dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Пікірлер әзірге жоқ"
+                        android:textColor="@color/dagdy_secondary"
+                        android:textSize="13sp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- SKILLS -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:text="Менің дағдыларым"
+                android:textColor="@color/dagdy_navy"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:background="@drawable/dagdy_card_bg"
+                android:orientation="vertical"
+                android:padding="17dp"
+                android:elevation="1dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🎓 Үйрете алатын дағдылар"
+                    android:textColor="@color/dagdy_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvTeachSkills"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Дағдылар әзірге қосылмаған"
+                    android:textColor="@color/dagdy_text"
+                    android:textSize="14sp"
+                    android:layout_marginTop="9dp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@color/dagdy_border"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📖 Үйренгісі келетін дағдылар"
+                    android:textColor="@color/dagdy_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="15dp"/>
+
+                <TextView
+                    android:id="@+id/tvLearnSkills"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Дағдылар әзірге қосылмаған"
+                    android:textColor="@color/dagdy_text"
+                    android:textSize="14sp"
+                    android:layout_marginTop="9dp"/>
+
+            </LinearLayout>
+
+            <!-- ACHIEVEMENTS -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:text="Менің жетістіктерім"
+                android:textColor="@color/dagdy_navy"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:background="@drawable/dagdy_card_bg"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:elevation="1dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Жиналған ұпайлар"
+                    android:textColor="@color/dagdy_secondary"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:id="@+id/tvProfilePoints"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:text="0"
+                    android:textColor="@color/dagdy_primary"
+                    android:textSize="30sp"
+                    android:textStyle="bold"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="15dp"
+                    android:background="@color/dagdy_border"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Аяқталған сабақтар"
+                    android:textColor="@color/dagdy_secondary"
+                    android:textSize="13sp"
+                    android:layout_marginTop="15dp"/>
+
+                <TextView
+                    android:id="@+id/tvCompletedLessons"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/dagdy_primary"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="8dp"
+                android:text="Әр аяқталған дағды алмасу үшін 10 ұпай жина!"
+                android:textColor="@color/dagdy_secondary"
+                android:textSize="13sp"/>
+
+            <!-- LOGOUT -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="20dp"
+                android:text="Аккаунттан шығу"
+                android:textColor="#C62828"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                app:icon="@drawable/ic_logout"
+                app:iconTint="#C62828"
+                app:iconPadding="10dp"
+                app:cornerRadius="16dp"
+                app:backgroundTint="#FCECEC"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/dagdy_white"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/dagdy_primary"
+        app:itemTextColor="@color/dagdy_primary"
+        app:labelVisibilityMode="labeled"
+        app:elevation="8dp"/>
+
+</LinearLayout>

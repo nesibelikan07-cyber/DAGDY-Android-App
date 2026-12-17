@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "839317980960",
+    "project_id": "dagdy-130d0",
+    "storage_bucket": "dagdy-130d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839317980960:android:2f770e12c750f67a89f945",
+        "android_client_info": {
+          "package_name": "com.example.dagdy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs18gCuHv1EvZ_qRnNsvM1eeockqjcrsM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

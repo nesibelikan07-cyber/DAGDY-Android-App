@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F5FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:title="Сабақ жоспарлау"
+            android:titleTextColor="#111D3B"
+            android:navigationIcon="@drawable/ic_arrow_back"
+            android:onClick="">
+
+        </com.google.android.material.appbar.MaterialToolbar>
+
+        <TextView
+            android:id="@+id/tvLessonPartner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="16dp"
+            android:background="@drawable/dagdy_card_bg"
+            android:text="Серіктес"
+            android:textColor="#111D3B"
+            android:textSize="17sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Сабақ күні"
+            android:textColor="#20233A"
+            android:textStyle="bold"
+            android:textSize="15sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnChooseDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="📅 Күнді таңдау"
+            android:backgroundTint="#7657E8" />
+
+        <TextView
+            android:id="@+id/tvLessonDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="Күн таңдалмаған"
+            android:textColor="#20233A"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Сабақ уақыты"
+            android:textColor="#20233A"
+            android:textStyle="bold"
+            android:textSize="15sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnChooseTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="🕒 Уақытты таңдау"
+            android:backgroundTint="#7657E8" />
+
+        <TextView
+            android:id="@+id/tvLessonTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="Уақыт таңдалмаған"
+            android:textColor="#20233A"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Сабақ тақырыбы"
+            android:textColor="#20233A"
+            android:textStyle="bold"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etLessonTopic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Мысалы: Ағылшын тілінің негіздері"
+            android:inputType="textCapSentences"
+            android:padding="14dp"
+            android:background="@drawable/dagdy_card_bg"
+            android:textColor="#20233A" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Онлайн кездесу сілтемесі (міндетті емес)"
+            android:textColor="#20233A"
+            android:textStyle="bold"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etMeetingLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="https://..."
+            android:inputType="textUri"
+            android:padding="14dp"
+            android:background="@drawable/dagdy_card_bg"
+            android:textColor="#20233A" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveLesson"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Сабақ ұсынысын жіберу"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#7657E8" />
+
+    </LinearLayout>
+</ScrollView>
